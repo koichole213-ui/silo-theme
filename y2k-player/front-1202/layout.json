@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "canvas": [
+  1200,
+  1875
+ ],
+ "body_rect": [
+  100,
+  100,
+  1000,
+  1675
+ ],
+ "body_corner_radius": 90,
+ "lcd_rect": [
+  212,
+  209,
+  776,
+  582
+ ],
+ "glass_window_rect": [
+  180.73,
+  175.73,
+  838.54,
+  648.54
+ ],
+ "wheel": {
+  "center": [
+   600,
+   1270
+  ],
+  "r_outer": 310,
+  "r_inner": 125
+ },
+ "center_button": {
+  "center": [
+   600,
+   1270
+  ],
+  "r": 125
+ },
+ "wheel_sectors": {
+  "menu": [
+   -45,
+   45
+  ],
+  "next": [
+   45,
+   135
+  ],
+  "play": [
+   135,
+   225
+  ],
+  "prev": [
+   225,
+   315
+  ]
+ },
+ "lanyard_anchors": {
+  "top_right": [
+   1060,
+   140
+  ],
+  "top_left": [
+   140,
+   140
+  ],
+  "bottom_right": [
+   1060,
+   1735
+  ]
+ },
+ "sticker_safe_area": "机身正面减去 LCD、转盘外 10px 范围",
+ "light": "左上圆形主光 22 W／直径 1.06，右侧补光 7 W／直径 0.85，顶部轮廓光 5 W／直径 0.68，环境强度 0.14（尺寸为 Blender 单位）。",
+ "blender_version": "4.5.17 LTS",
+ "notes": "转盘交互内半径 125 px，实体内半径 129.85 px，差值为中心键留缝。玻璃外框坐标为带装配缝的实体边缘。角度从正上方开始顺时针。RGB 用 sRGB 编码，解码到线性光空间计算换色，alpha 保持线性。AO 是轻量缝隙乘色，阴影是收柔并限制在画幅内的 Shadow Catcher。",
+ "diffuse_scale": 2.652
+}
